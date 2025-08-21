@@ -1,0 +1,13 @@
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\bin\Debug\SchimbValutar.exe.config
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\bin\Debug\SchimbValutar.exe
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\bin\Debug\SchimbValutar.pdb
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.csproj.AssemblyReference.cache
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.Form1.resources
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.Properties.Resources.resources
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.csproj.GenerateResource.cache
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.csproj.CoreCompileInputs.cache
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.exe
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.pdb
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.Form2Adaugare.resources
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.FormaAdaugaCursuri.resources
+C:\Users\georg\Desktop\ProiectPAW\SchimbValutar\SchimbValutar\obj\Debug\SchimbValutar.BazaDeDate.resources
